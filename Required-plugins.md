@@ -1,5 +1,3 @@
-This page is meant for the [main](https://github.com/OpenWebconcept/openpdd/tree/main) branch which hasn't been released yet.
-
 1. [GravityForms](https://www.gravityforms.com/)
 2. [GravityForms DigiD](https://github.com/yardinternet/owc-gravityforms-digid)
 3. [GravityForms CSP Fixer](https://github.com/yardinternet/plugin-gravityforms-csp-fixer)
