@@ -1,4 +1,4 @@
-1. [GravityForms](https://www.gravityforms.com/)
+1. [GravityForms](https://www.gravityforms.com/) (This is a premium plugin, so you’ll need to provide your own licensed copy.)
 2. [GravityForms DigiD](https://github.com/yardinternet/owc-gravityforms-digid)
 3. [GravityForms CSP Fixer](https://github.com/yardinternet/plugin-gravityforms-csp-fixer)
 4. [Prefill GravityForms](https://github.com/OpenWebconcept/plugin-prefill-gravity-forms)
